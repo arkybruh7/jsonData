@@ -1,0 +1,14 @@
+[
+    {
+        "Name": "Rahul  Shrestha",
+        "Age": 34,
+        "Degree": "MASTERS",
+        "Masters Degree": true
+    },
+    {
+        "Name": "Narendra Modi",
+        "Age": 90,
+        "Degree": "NONEE",
+        "Masters Degree": false
+    }
+]
